@@ -1,4 +1,4 @@
-"""
+    
 def read_labeled_image_list(image_list_file):
     """Reads a .txt file containing pathes and labeles
     Args:
@@ -49,4 +49,3 @@ label = preprocess_label(label)
 # Optional Image and Label Batching
 image_batch, label_batch = tf.train.batch([image, label],
                                           batch_size=batch_size)
-"""
