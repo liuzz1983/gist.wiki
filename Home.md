@@ -1,3 +1,5 @@
+## read image and label from disk
+    
     def read_labeled_image_list(image_list_file):
         """Reads a .txt file containing pathes and labeles
         Args:
