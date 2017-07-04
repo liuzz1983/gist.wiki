@@ -1,4 +1,5 @@
-**Attention在文本摘要任务（输入为文章，输出为文本摘要）上的可视化（图片来自论文A Neural Attention Model for Abstractive Sentence Summarization, 2015）
+`
+Attention在文本摘要任务（输入为文章，输出为文本摘要）上的可视化（图片来自论文A Neural Attention Model for Abstractive Sentence Summarization, 2015）
 
 进一步阅读
 
@@ -32,4 +33,5 @@ Implementing simple neural attention model (for padded inputs) https://github.co
 Attention layer requires another PR 
 https://github.com/fchollet/keras/issues/1094
 seq2seq library
-https://github.com/farizrahman4u/seq2seq**
+https://github.com/farizrahman4u/seq2seq
+`
